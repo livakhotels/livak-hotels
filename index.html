@@ -13,7 +13,7 @@ header p{color:#ddd;margin-top:8px}
 .btn{display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:14px;border:none;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;padding:20px;max-width:1100px;margin:auto}
 .card{background:#1a1a1a;border:1px solid #333;border-radius:16px;padding:20px}
-.card img{width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:8px}
 .card h2{color:#d4af37}
 .card p.addr{color:#bbb;margin:6px 0 12px}
 table{width:100%;border-collapse:collapse}td{padding:8px 4px;border-bottom:1px solid #333}td:last-child{text-align:right;color:#ffd700;font-weight:bold}
@@ -21,6 +21,8 @@ table{width:100%;border-collapse:collapse}td{padding:8px 4px;border-bottom:1px s
 .form h2{color:#d4af37;text-align:center;margin-bottom:16px}
 .form label{font-size:13px;color:#ccc}
 .form input,.form select{width:100%;padding:12px;border-radius:10px;border:1px solid #444;background:#111;color:#fff;margin:6px 0 14px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.gallery img:first-child{grid-column:span 2;height:220px}
 footer{text-align:center;padding:24px;background:#000;border-top:2px solid #c9a227}
 </style>
 </head>
@@ -45,7 +47,7 @@ window.open("https://wa.me/2347069439273?text="+msg);
 </script>
 
 <div class="grid">
-<div class="card"><img src="signature.jpg"><h2>Livak Signature</h2><p class="addr">No. 2 Ngurore Street, Karewa Extension</p><table><tr><td>Presidential</td><td>₦250,000</td></tr><tr><td>Super Executive</td><td>₦200,000</td></tr><tr><td>Platinum</td><td>₦120,000</td></tr><tr><td>Deluxe</td><td>₦70,000</td></tr><tr><td>Superior</td><td>₦55,000</td></tr><tr><td>Classic</td><td>₦50,000</td></tr></table></div>
+<div class="card"><div class="gallery"><img src="signature1.jpg"><img src="signature2.jpg"><img src="signature3.jpg"><img src="signature4.jpg"><img src="signature5.jpg"></div><h2>Livak Signature</h2><p class="addr">No. 2 Ngurore Street, Karewa Extension</p><table><tr><td>Presidential</td><td>₦250,000</td></tr><tr><td>Super Executive</td><td>₦200,000</td></tr><tr><td>Platinum</td><td>₦120,000</td></tr><tr><td>Deluxe</td><td>₦70,000</td></tr><tr><td>Superior</td><td>₦55,000</td></tr><tr><td>Classic</td><td>₦50,000</td></tr></table></div>
 <div class="card"><img src="inn.jpg"><h2>Livak INN</h2><p class="addr">19 Abacha Road, Karu, Abuja</p><table><tr><td>Executive</td><td>₦55,000</td></tr><tr><td>Deluxe</td><td>₦39,800</td></tr><tr><td>Superior</td><td>₦32,700</td></tr></table></div>
 <div class="card"><img src="exclusive.jpg"><h2>Livak Exclusive</h2><p class="addr">Address to be updated</p><table><tr><td>Platinum</td><td>₦65,000</td></tr><tr><td>Executive</td><td>₦50,000</td></tr><tr><td>Superior</td><td>₦35,000</td></tr><tr><td>Classic</td><td>₦30,000</td></tr></table></div>
 <div class="card"><img src="arena.jpg"><h2>Livak Arena</h2><p class="addr">Old Oando Filling Station, Adjacent Numan Old Motor Park</p><table><tr><td>Platinum</td><td>₦55,000</td></tr><tr><td>Super Executive</td><td>₦48,000</td></tr><tr><td>Superior</td><td>₦40,000</td></tr><tr><td>Classic</td><td>₦35,000</td></tr></table></div>
